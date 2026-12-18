@@ -3,7 +3,7 @@
 
 A vulnerable Node.js demo application, based on the [Dreamers Lab tutorial](http://dreamerslab.com/blog/en/write-a-todo-list-with-express-and-mongodb/).
 
-## adding test comment 18/12/2026
+## adding test comment 18/12/2026 - should trigger build 3 and new email notifications
 
 ## Features
 
